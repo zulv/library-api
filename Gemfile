@@ -25,7 +25,7 @@ gem "bootsnap", require: false
 gem "rswag-api"
 gem "rswag-ui"
 gem "ostruct"
-gem "pagy", "~> 43.8"
+gem "pagy", "~> 43.9"
 gem "discard", "~> 2.0"
 
 # Use Rack CORS for handling Cross-Origin Resource Sharing (CORS), making cross-origin Ajax possible
